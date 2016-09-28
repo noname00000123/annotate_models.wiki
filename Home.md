@@ -1,3 +1,4 @@
+``   
    # Example annotate a single file from console
 
    require 'annotate'
@@ -46,3 +47,4 @@
       "## Schema Information\n# Schema version: 20160820033929", 
       options
    )
+``
